@@ -326,6 +326,8 @@ def home_page():
 <style>
 {css}section h3{{font-size:19px;margin:0 0 10px}}
 .country{{display:grid;gap:14px}}
+.country h2,html.ko .country h2{{font-family:var(--f-body);font-weight:700;font-size:26px;line-height:1.2;letter-spacing:-.01em;text-transform:none;color:var(--fg);margin:0 0 2px}}
+@media (max-width:520px){{.country h2,html.ko .country h2{{font-size:23px}}}}
 </style>
 </head>
 <body>
